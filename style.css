@@ -1,40 +1,47 @@
 body {
-  font-family: system-ui, sans-serif;
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 0 16px;
-  line-height: 1.6;
+    font-family: system-ui, sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 16px;
+    line-height: 1.6;
 }
 
 header {
-  text-align: center;
-  padding: 32px 0;
-  border-bottom: 1px solid #ccc;
+    text-align: center;
+    padding: 32px 0;
+    border-bottom: 1px solid #ccc;
 }
 
 h2 {
-  color: #8a4b2a;
+    color: #8a4b2a;
 }
 
 .dish {
-  border: 1px solid #ccc;
-  padding: 16px;
-  margin-bottom: 16px;
+    border: 1px solid #ccc;
+    padding: 16px;
+    flex: 1 1 220px;
 }
 
 nav a {
-  text-decoration: none;
-  color: #8a4b2a;
-  padding: 0 12px;
+    text-decoration: none;
+    color: #8a4b2a;
+    padding: 0 12px;
 }
 
-th, td {
-  text-align: left;
-  padding: 16px;
+th,
+td {
+    text-align: left;
+    padding: 16px;
 }
 
 footer {
-  text-align: center;
-  color: grey;
-  padding-top: 40px;
+    text-align: center;
+    color: grey;
+    padding-top: 40px;
+}
+
+.dishes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
 }
