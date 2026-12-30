@@ -1,0 +1,13 @@
+h2 {
+    color: #8a4b2a;
+}
+
+.dish {
+    border: 1px solid #ccc;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+nav a {
+text-decoration: none;
+}
