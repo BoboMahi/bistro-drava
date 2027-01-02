@@ -48,6 +48,10 @@ footer {
 }
 
 
+.hidden {
+    display:none;
+}
+
 @media (max-width: 600px) {
   h1 {
     font-size: 24px;
@@ -62,5 +66,5 @@ nav a {
 }
 th, td {
     padding: 8px;
-}
+    }
 }
