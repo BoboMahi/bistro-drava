@@ -1,3 +1,4 @@
+
 body {
     font-family: system-ui, sans-serif;
     max-width: 800px;
@@ -44,4 +45,22 @@ footer {
     display: flex;
     flex-wrap: wrap;
     gap: 16px;
+}
+
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 24px;
+  }
+header {
+padding-top: 16px;
+padding-bottom: 16px;
+    }
+nav a {
+    display: block;
+    padding: 12px;
+}
+th, td {
+    padding: 8px;
+}
 }
